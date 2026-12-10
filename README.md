@@ -4,7 +4,7 @@
 
 A one-line entry for make.fun's "Funniest Error Message for Real Life Wins" bounty: the Monday-morning feeling, phrased the way a computer would report it.
 
-> Error 404: Motivation not found — it went out for a five-minute break in January and never came back. Restart your day and try again.
+> Error 404: Motivation not found — it left for a five-minute break six months ago and its out-of-office reply is still loading. Please restart your day and try again.
 
 ## Run it
 

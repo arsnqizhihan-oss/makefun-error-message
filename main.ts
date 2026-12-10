@@ -4,12 +4,15 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 // One line, written for this entry: the Monday-morning feeling,
-// phrased the way a computer would report it.
+// phrased the way a computer would report it — the break that never ended.
 const LINE =
-  'Error 404: Motivation not found — it went out for a five-minute break in January and never came back. Restart your day and try again.';
+  'Error 404: Motivation not found — it left for a five-minute break six months ago and its out-of-office reply is still loading. Please restart your day and try again.';
 
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`error message must be 1-200 characters, got ${LINE.length}`);
+}
+if (LINE.includes('\n') || !LINE.startsWith('Error ') || !LINE.endsWith('.')) {
+  throw new Error('error message must be a single line starting with "Error " and ending with a period');
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
